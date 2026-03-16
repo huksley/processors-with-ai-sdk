@@ -3,10 +3,7 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "start": "pnpx tsx index.ts",
-    "start:stream": "pnpx tsx stream-example.ts",
-    "start:tripwire": "pnpx tsx tripwire-example.ts",
-    "start:memory": "pnpx tsx memory-example.ts"
+    "start": "npx tsx index.ts"
   },
   "dependencies": {
     "@ai-sdk/openai": "latest",

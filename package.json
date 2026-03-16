@@ -1,0 +1,25 @@
+{
+  "name": "examples-processors-with-ai-sdk",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "pnpx tsx index.ts",
+    "start:stream": "pnpx tsx stream-example.ts",
+    "start:tripwire": "pnpx tsx tripwire-example.ts",
+    "start:memory": "pnpx tsx memory-example.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "latest",
+    "@mastra/ai-sdk": "latest",
+    "@mastra/core": "latest",
+    "@mastra/libsql": "latest",
+    "ai": "latest",
+    "dotenv-cli": "^11.0.0",
+    "tsx": "^4.21.0",
+    "zod": "4"
+  },
+  "version": "0.0.1",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
